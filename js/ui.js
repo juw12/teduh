@@ -253,7 +253,10 @@ export function showTitle({ hasSave, settings, onContinue, onStart, onLang, onHo
       hasSave ? h('button', { class: 'btn primary wide', type: 'button', id: 'continueBtn', onclick: onContinue, text: t('continue') }) : null,
       form,
       h('button', { class: 'btn ghost wide howto-btn', type: 'button', id: 'howToBtn', onclick: () => onHowTo?.(), text: t('howToPlay') }),
-      h('p', { class: 'fine' }, `v${VERSION} · `, h('a', { href: 'https://github.com/juw12/teduh', target: '_blank', rel: 'noopener', text: 'GitHub' }), ' · MIT')));
+      h('p', { class: 'fine' }, `v${VERSION} · `, h('a', { href: 'https://github.com/juw12/teduh', target: '_blank', rel: 'noopener', text: 'GitHub' }), ' · MIT'),
+      h('p', { class: 'fine' }, t('supportMaker') + ' ',
+        h('a', { href: 'https://trakteer.id/juw12', target: '_blank', rel: 'noopener', text: 'Trakteer' }), ' / ',
+        h('a', { href: 'https://github.com/sponsors/juw12', target: '_blank', rel: 'noopener', text: 'GitHub Sponsors' }))));
   };
   render();
 }
